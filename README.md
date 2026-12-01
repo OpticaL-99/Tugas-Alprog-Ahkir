@@ -1,4 +1,4 @@
-# Perpustakaan Digital (Bahasa C)
+# Library Digital ( C Language )
 
 Program perpustakaan digital berbasis terminal yang ditulis dalam bahasa C dengan konsep dasar saja: **array**, **sequential search**, dan **sorting**. Pengguna dapat melihat daftar buku per kategori, meminjam buku dengan memasukkan nomornya, menentukan lama peminjaman, dan mengembalikan buku.
 
