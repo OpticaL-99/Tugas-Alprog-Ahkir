@@ -1,4 +1,4 @@
-# Library Digital ( C Language )
+# Library Digital ( in a C-based terminal )
 
 Program perpustakaan digital berbasis terminal yang ditulis dalam bahasa C dengan konsep dasar saja: **array**, **sequential search**, dan **sorting**. Pengguna dapat melihat daftar buku per kategori, meminjam buku dengan memasukkan nomornya, menentukan lama peminjaman, dan mengembalikan buku.
 
@@ -50,63 +50,22 @@ Kategori Sejarah :
    9) Sejarah Indonesia         (stok: 2)
 =================================
 
-Masukkan nomor buku yang ingin dipinjam: 7
-Berapa hari ingin meminjam (1-14 hari)? 5
+Masukkan nomor buku yang ingin dipinjam: 7 
+Berapa hari ingin meminjam (1-14 hari)? 5 
 
 Berhasil! Buku "Dilan 1990" dipinjam selama 5 hari.
 ```
-
-## Pilihan Versi Kode
-
-Semua versi memiliki fitur dan tampilan yang sama.
-
-| File | Ciri | Cocok untuk |
-|---|---|---|
-| `perpustakaan.c` | Memakai `struct` dan `string.h`. | Memahami alur dasar dengan data yang terstruktur. |
-| `perpustakaan_simpel.c` | Hanya `stdio.h`, tanpa `struct`. Memiliki bubble sort dan fungsi sequential search (`cariBuku`). | Tugas yang mensyaratkan sort dan sequential search. |
-| `perpustakaan_ringkas_A.c` | Versi singkat dengan bubble sort. Urutan data buku bebas. | Presentasi (direkomendasikan). |
-| `perpustakaan_ringkas_B.c` | Versi paling singkat tanpa sorting. Data buku harus sudah berurutan per kategori dan A-Z. | Penjelasan singkat tanpa syarat algoritma. |
 
 ## Cara Menjalankan
 
 Pastikan compiler C (misalnya GCC) sudah terpasang, lalu:
 
 ```bash
-gcc perpustakaan_ringkas_A.c -o perpustakaan
-./perpustakaan
+gcc Library_Digital.c -o Library_Digital
+./Library_Digital
 ```
 
-Di Windows, jalankan dengan `perpustakaan.exe`.
-
-## Cara Mengubah Daftar Buku
-
-### Versi `perpustakaan_simpel.c`, `perpustakaan_ringkas_A.c`, dan `perpustakaan_ringkas_B.c`
-
-Edit tiga array data di bagian atas file. Urutan isi ketiganya harus sama, yaitu elemen ke-1 dari tiap array menjelaskan buku yang sama.
-
-```c
-char namaKategori[][8] = {"Ilmiah", "Komik", "Novel", "Sejarah"};
-char judul[][20]       = {"Science", "Book of Physics", ...};
-int  kategori[]        = {0, 0, ...};   /* kode kategori: 0 = Ilmiah, 1 = Komik, ... */
-int  stok[]            = {3, 2, ...};
-```
-
-Hal yang perlu diperhatikan:
-
-- Kode kategori adalah urutan nama di `namaKategori` (dimulai dari 0). Urutan tampil kategori mengikuti urutan nama tersebut.
-- Jika ada judul lebih dari 19 huruf, perbesar angka `20` pada `judul[][20]`.
-- Jika jumlah buku berubah, sesuaikan nilai `jumlahBuku` (dan ukuran `urutan[]` di versi A).
-- Di versi B, data harus ditulis sudah berurutan per kategori dan A-Z di dalam kategori.
-
-### Versi `perpustakaan.c`
-
-Edit fungsi `isiDataBuku()` dengan format:
-
-```c
-tambahBuku("Kategori", "Judul Buku", stok);
-```
-
-Urutan penulisan bebas karena program akan mengurutkannya sendiri.
+Di Windows, jalankan dengan `.exe`.
 
 ## Konsep yang Dipakai
 
@@ -116,9 +75,12 @@ Urutan penulisan bebas karena program akan mengurutkannya sendiri.
 - **Fungsi** untuk memisahkan tiap fitur: menampilkan daftar, meminjam, melihat pinjaman, dan mengembalikan buku.
 - **Perulangan dan percabangan** (`do-while`, `for`, `if`, `switch`) untuk menu dan validasi.
 
-## Ide Pengembangan
+## Ide yang Bisa Dikembangkan
 
 - Menghitung denda keterlambatan.
 - Mencari buku berdasarkan kata kunci judul.
 - Menyimpan data ke file agar riwayat tidak hilang saat program ditutup.
 - Login dan riwayat peminjaman per pengguna.
+
+## Link Penjelasan
+$link
