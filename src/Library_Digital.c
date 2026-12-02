@@ -68,7 +68,7 @@ void pinjamBuku() {
     do {
         printf("Berapa hari ingin meminjam (1-14 hari)? ");
         hari = bacaAngka();
-        if (hari < 1 || hari > 14) printf("Input tidak valid, coba lagi.\n");
+        if (hari < 1 || hari > 14) printf("Maaf, Batas peminjaman minimal 1 Hari dan maksimal 2 Minggu saja!\n");
     } 
         while (hari < 1 || hari > 14);
         stok[indeks]--; pinjamIndeks[jumlahPinjam] = indeks; pinjamHari[jumlahPinjam++] = hari;
