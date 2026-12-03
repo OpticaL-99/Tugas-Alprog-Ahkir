@@ -14,14 +14,14 @@ int bacaAngka() {
     return angka;
 }
 
-/* Bandingkan dua teks: negatif jika a < b, 0 jika sama, positif jika a > b */
+//Bandingkan dua teks: negatif jika a < b, 0 jika sama, positif jika a > b 
 int bandingTeks(char a[], char b[]) {
     int i = 0;
         while (a[i] && a[i] == b[i]) i++;
     return a[i] - b[i];
 }
 
-/* Bubble sort: kategori dulu, lalu judul. Yang diurutkan adalah array urutan[] */
+//Bubble sort: kategori dulu, lalu judul. Yang diurutkan adalah array urutan[] 
 void urutkanBuku() {
     int i, j, temp, selisih;
     for (i = 0; i < jumlahBuku; i++) urutan[i] = i;
@@ -35,7 +35,7 @@ void urutkanBuku() {
 
 void tampilDaftar() {
     int i, kategoriSekarang = -1;
-    printf("\n========== DAFTAR BUKU ==========\n");
+    printf("\n- DAFTAR BUKU -\n");
     for (i = 0; i < jumlahBuku; i++) {
         if (kategori[urutan[i]] != kategoriSekarang) {
             kategoriSekarang = kategori[urutan[i]];
@@ -43,17 +43,15 @@ void tampilDaftar() {
         }
         printf("  %2d) %-25s (stok: %d)\n", i + 1, judul[urutan[i]], stok[urutan[i]]);
     }
-    printf("=================================\n");
 }
 
 void tampilPinjaman() {
     int i;
-    printf("\n===== BUKU YANG ANDA PINJAM =====\n");
+    printf("\n- BUKU YANG ANDA PINJAM -\n");
         if (!jumlahPinjam) printf("Belum ada buku yang dipinjam.\n");
             for (i = 0; i < jumlahPinjam; i++)
 
         printf("%d) %-25s - %d hari\n", i + 1, judul[pinjamIndeks[i]], pinjamHari[i]);
-    printf("=================================\n");
 }
 
 void pinjamBuku() {
@@ -92,7 +90,7 @@ int main() {
     int menu;
     urutkanBuku();
     do {
-        printf("\n===== PERPUSTAKAAN DIGITAL =====\n1. Pinjam buku\n2. Lihat buku yang dipinjam\n3. Kembalikan buku\n0. Keluar\nPilih menu: ");
+        printf("\n- PERPUSTAKAAN DIGITAL -\n1. Pinjam buku\n2. Lihat buku yang dipinjam\n3. Kembalikan buku\n0. Keluar\nPilih menu: ");
         menu = bacaAngka();
         if (menu == 1) pinjamBuku();
         else if (menu == 2) tampilPinjaman();
