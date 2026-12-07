@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| Nama | [isi nama] |
-| NIM | [isi NIM] |
-| Mata Kuliah | [isi mata kuliah] |
-| Dosen | [isi nama dosen] |
+| Nama | Raja Maulana |
+| NIM | 2611027 |
+| Mata Kuliah | Algoritma dan Pemrograman |
+| Dosen | Liptia Venica, ST. MT |
 
 ## 1. Pendahuluan
 
