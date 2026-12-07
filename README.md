@@ -31,14 +31,6 @@ Program perpustakaan digital berbasis terminal yang ditulis dalam bahasa C denga
 Pilih menu:
 ```
 
-## Konsep yang Dipakai
-
-- **Array** untuk menyimpan data buku dan data peminjaman.
-- **Bubble sort** untuk mengurutkan buku berdasarkan kategori, lalu judul.
-- **Sequential search** untuk mencari buku berdasarkan nomor (di `perpustakaan.c` dan `perpustakaan_simpel.c`).
-- **Fungsi** untuk memisahkan tiap fitur: menampilkan daftar, meminjam, melihat pinjaman, dan mengembalikan buku.
-- **Perulangan dan percabangan** (`do-while`, `for`, `if`, `switch`) untuk menu dan validasi.
-
 ## Ide yang Bisa Dikembangkan
 
 - Menghitung denda keterlambatan.
