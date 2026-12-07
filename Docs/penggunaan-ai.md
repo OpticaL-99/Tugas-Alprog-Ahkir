@@ -1,38 +1,12 @@
-# Penggunaan AI
+# Penggunaan AI dan Sumber Belajar
 
-Dokumen ini menjelaskan bagaimana AI digunakan dalam proyek ini.
+## Pernyataan Resmi 
+Dengan ini saya menggunakan bantuan AI dalam tugas akhir ini, dan saya memanfaatkan bantuan AI untuk _check and recheck_ untuk penggunaan sintaks dan bug pada program, juga membantu dalam menyusun `catatan-proses`, ` laporan`, `penggunaan-ai`, `pengujian`, `rancangan` dan `usulan-masalah`. Yang dimaksud dalam membantu disini adalah yaitu adalah membantu merancang proses dan menjadi pedoman dimana letak kesalahan yang saya perbuat dari sintaks yang sudah dibuat. Saya juga menguji keseluruhan file `src/Library_Digital.c` di terminal VSCode, serta meninjau kesesuaian isi setiap file dengan ketentuan tugas akhir.
 
-## Alat yang Digunakan
-
-Claude (buatan Anthropic), melalui antarmuka chat.
-
-## Bagian yang Dibantu AI
+## Interaksi AI Paling Berpengaruh
 
 | Bagian | Bantuan AI |
 |---|---|
-| Penulisan kode | AI menulis versi awal program dan perubahan-perubahan berikutnya berdasarkan permintaan pengguna. |
-| Penyederhanaan kode | AI mengubah kode menjadi versi tanpa `struct` dan tanpa `string.h`, lalu meringkasnya menjadi `Library_digital.c`. |
-| Penamaan variabel | AI menjelaskan arti nama singkat dan menggantinya dengan nama lengkap. |
-| Pengujian | AI menjalankan program dengan beberapa skenario input dan mencatat hasilnya. |
-| Dokumentasi | AI menyusun README dan dokumen di folder `docs`. |
+| Cek Sintaks dan Fungsi Perogram | AI Mengaudit dan meninspeksi letak kesalahan yang saya perbuat . |
+| Perancangan Dokumen | AI membantu memberikan rancangan dalam penyusunan `catatan-proses`, ` laporan`, `penggunaan-ai`, `pengujian`, `rancangan` dan `usulan-masalah` . |
 
-## Bagian yang Ditentukan Pengguna
-
-- Tujuan program dan alur pinjam buku: ditanya hari pinjam, dan ada pesan jika buku tidak ditemukan.
-- Pengelompokan dan pengurutan daftar buku per kategori.
-- Perubahan input dari judul menjadi nomor buku, karena adanya masalah spasi berlebih.
-- Penghapusan menu "Lihat daftar buku".
-- Batasan konsep: hanya fungsi dasar, `stdio.h`, dan input/output yang tetap sama.
-- Pemilihan versi akhir (`Library_digital.c`) dan penentuan daftar buku asli.
-
-## Cara Memverifikasi Hasil AI
-
-- Program dikompilasi dengan `gcc -Wall` dan dijalankan.
-- Setiap perubahan dicek agar input dan output ke pengguna tidak berubah.
-- Skenario uji dicatat di `pengujian.md`.
-
-## Catatan
-
-- Kode dan dokumen dari AI perlu dipahami dan diperiksa oleh pengguna sebelum dikumpulkan atau dipresentasikan. Pengguna sebaiknya bisa menjelaskan tiap fungsi, terutama `urutkanBuku()` dan `urutan[]`.
-- Data buku di dalam kode masih data contoh. Pengguna perlu mengganti dengan data yang sebenarnya.
-- Jika tugas atau mata kuliah mewajibkan pencantuman penggunaan AI, dokumen ini dapat dilampirkan. Bagian "Bagian yang Ditentukan Pengguna" sebaiknya disesuaikan dengan kontribusi sebenarnya.

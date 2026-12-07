@@ -38,5 +38,5 @@ Pilih menu:
 - Menyimpan data ke file agar riwayat tidak hilang saat program ditutup.
 - Login dan riwayat peminjaman per pengguna.
 
-## Link Penjelasan
+## Video Penjelasan
 $link
