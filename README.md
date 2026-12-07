@@ -1,8 +1,8 @@
 # Library Digital ( in a C-based terminal )
 
-Nama : Raja Maulana
-Kelas : 1A — S1 Mekatronika dan Kecerdasan Buatan (MKB), Universitas Pendidikan Indonesia (UPI) Kampus Purwakarta
-Mata Kuliah : Algoritma dan Pemrograman
+- Nama : Raja Maulana
+- Kelas : 1A — S1 Mekatronika dan Kecerdasan Buatan (MKB), Universitas Pendidikan Indonesia (UPI) Kampus Purwakarta
+- Mata Kuliah : Algoritma dan Pemrograman
 
 Program perpustakaan digital berbasis terminal yang ditulis dalam bahasa C dengan konsep dasar saja: **array**, **sequential search**, dan **sorting**. Pengguna dapat melihat daftar buku per kategori, meminjam buku dengan memasukkan nomornya, menentukan lama peminjaman, dan mengembalikan buku.
 
