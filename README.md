@@ -27,46 +27,6 @@ Program perpustakaan digital berbasis terminal yang ditulis dalam bahasa C denga
 Pilih menu:
 ```
 
-## Contoh Tampilan
-
-```
-========== DAFTAR BUKU ==========
-
-Kategori Ilmiah :
-   1) Biologi Dasar             (stok: 2)
-   2) Book of Physics           (stok: 2)
-   3) Science                   (stok: 3)
-
-Kategori Komik :
-   4) Doraemon Vol 1            (stok: 2)
-   5) Naruto Vol 1              (stok: 3)
-
-Kategori Novel :
-   6) Bumi Manusia              (stok: 1)
-   7) Dilan 1990                (stok: 2)
-   8) Laskar Pelangi            (stok: 4)
-
-Kategori Sejarah :
-   9) Sejarah Indonesia         (stok: 2)
-=================================
-
-Masukkan nomor buku yang ingin dipinjam: 7 
-Berapa hari ingin meminjam (1-14 hari)? 5 
-
-Berhasil! Buku "Dilan 1990" dipinjam selama 5 hari.
-```
-
-## Cara Menjalankan
-
-Pastikan compiler C (misalnya GCC) sudah terpasang, lalu:
-
-```bash
-gcc Library_Digital.c -o Library_Digital
-./Library_Digital
-```
-
-Di Windows, jalankan dengan `.exe`.
-
 ## Konsep yang Dipakai
 
 - **Array** untuk menyimpan data buku dan data peminjaman.
