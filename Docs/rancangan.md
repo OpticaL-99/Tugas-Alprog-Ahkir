@@ -106,4 +106,4 @@ Kategori Ilmiah :
 
 ## Pseudocode / Flowchart 
 
-![Flowchart Program](./Docs/assets/Flowchart_Library_Digital-1. Main Program.drawio.png)
+![Flowchart Program](./Docs/assets/Flowchart_Library_Digital.png)
