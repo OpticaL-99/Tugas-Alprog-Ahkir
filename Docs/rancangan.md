@@ -2,7 +2,7 @@
 
 ## 1. Gambaran Umum
 
-Program (`Library_digital.c`) berjalan dalam satu perulangan menu. Pengguna memilih salah satu dari tiga aksi (pinjam, lihat pinjaman, kembalikan) atau keluar. Data buku dan data peminjaman disimpan dalam array. Program hanya memakai `stdio.h`.
+Program (`Library_digital.c`) berjalan dalam satu perulangan menu. Pengguna memilih salah satu dari tiga aksi (pinjam, lihat pinjaman, kembalikan) atau keluar. Data buku dan data peminjaman disimpan dalam array.
 
 ## 2. Struktur Data
 
@@ -85,18 +85,6 @@ Nomor valid? -- tidak --> "Dibatalkan"
 Tambah stok, geser array pinjaman, kurangi jumlahPinjam
 ```
 
-## 5. Algoritma Sorting
-
-Bubble sort pada `urutan[]` dengan aturan pembanding:
-
-1. Bandingkan kode kategori kedua buku.
-2. Jika kategori sama, bandingkan judul dengan `bandingTeks()`.
-3. Jika urutannya terbalik, tukar kedua isi `urutan[]`.
-
-Nomor yang tampil untuk pengguna adalah posisi di `urutan[]` ditambah 1, sehingga nomor berlanjut antar kategori (1, 2, 3, ...). Nomor yang diketik pengguna dipetakan kembali ke posisi buku di array data lewat `urutan[]`.
-
-## 6. Rancangan Tampilan
-
 Menu:
 
 ```
@@ -115,3 +103,7 @@ Kategori Ilmiah :
    1) Biologi Dasar             (stok: 2)
    2) Book of Physics           (stok: 2)
 ```
+
+## Pseudocode / Flowchart 
+
+![Flowchart Program](./assets/flowchart-program.drawio.svg)
