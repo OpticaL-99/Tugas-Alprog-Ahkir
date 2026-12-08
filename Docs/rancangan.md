@@ -10,9 +10,7 @@ Data disimpan dalam array paralel, artinya elemen dengan indeks yang sama di tia
 
 | Array / Variabel | Tipe | Fungsi |
 |---|---|---|
-| `namaKategori[][8]` | teks | Nama kategori: Ilmiah, Komik, Novel, Sejarah |
 | `judul[][20]` | teks | Judul tiap buku |
-| `kategori[]` | angka | Kode kategori tiap buku (indeks di `namaKategori`) |
 | `stok[]` | angka | Jumlah stok tiap buku |
 | `urutan[]` | angka | Urutan tampil buku setelah diurutkan |
 | `pinjamIndeks[]` | angka | Buku yang sedang dipinjam (posisi di array data) |
@@ -117,8 +115,3 @@ Kategori Ilmiah :
    1) Biologi Dasar             (stok: 2)
    2) Book of Physics           (stok: 2)
 ```
-
-## 7. Catatan Rancangan
-
-- `pinjamIndeks[]` menyimpan posisi buku di array data, bukan nomor yang tampil di daftar.
-- Panjang judul dibatasi 19 huruf dan nama kategori 7 huruf, sesuai ukuran array. Ukuran ini dapat diperbesar di bagian atas kode.

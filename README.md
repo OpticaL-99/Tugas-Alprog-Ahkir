@@ -20,23 +20,6 @@ Program perpustakaan digital berbasis terminal yang ditulis dalam bahasa C denga
 - **Daftar pinjaman.** Pengguna dapat melihat buku apa saja yang sedang dipinjam beserta lama pinjamnya.
 - **Pengembalian buku.** Buku dikembalikan dengan memilih nomor urut dari daftar pinjaman.
 
-## Menu
-
-```
-===== PERPUSTAKAAN DIGITAL =====
-1. Pinjam buku
-2. Lihat buku yang dipinjam
-3. Kembalikan buku
-0. Keluar
-Pilih menu:
-```
-
-## Ide yang Bisa Dikembangkan
-
-- Menghitung denda keterlambatan.
-- Mencari buku berdasarkan kata kunci judul.
-- Menyimpan data ke file agar riwayat tidak hilang saat program ditutup.
-- Login dan riwayat peminjaman per pengguna.
-
 ## Video Penjelasan
-$link
+[Video Penjelasan Library Digital Berbasis C
+](https://youtu.be/Iht634tlDH8)

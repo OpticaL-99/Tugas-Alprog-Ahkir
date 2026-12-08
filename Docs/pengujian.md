@@ -30,8 +30,3 @@ Setelah dipinjam      : 3) Science   (stok: 2)
 Setelah dikembalikan  : 3) Science   (stok: 3)
 ```
 
-## Catatan
-
-- Pengujian masih manual dan hanya memakai data contoh. Setelah data buku diganti dengan data asli, skenario 6 (stok habis) perlu diulang dengan buku yang stoknya kecil.
-- Jika input berakhir tanpa perintah keluar (misalnya input dari file yang habis), program akan terus mengulang menu. Ini tidak terjadi pada pemakaian normal lewat keyboard.
-- Belum diuji: judul yang lebih panjang dari 19 huruf, dan jumlah buku lebih dari 9.

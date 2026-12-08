@@ -22,7 +22,7 @@ Program berjalan di terminal, memakai data buku yang ditulis di dalam kode, dan 
 
 Pengguna dapat:
 
-1. meminjam buku dengan memilih nomor dari daftar yang dikelompokkan per kategori;
+1. meminjam buku dengan memilih nomornya;
 2. menentukan lama peminjaman (1-14 hari);
 3. melihat buku yang sedang dipinjam;
 4. mengembalikan buku.
@@ -31,7 +31,7 @@ Fitur pendukung: stok per buku, batas 10 pinjaman sekaligus, serta validasi inpu
 
 ## 3. Rancangan
 
-Data disimpan dalam array paralel (`judul`, `kategori`, `stok`) dan array peminjaman (`pinjamIndeks`, `pinjamHari`). Buku diurutkan dengan bubble sort berdasarkan kategori, lalu judul. Yang diurutkan adalah array `urutan[]` sehingga cukup menukar angka. Program dibagi ke dalam fungsi: `bacaAngka`, `bandingTeks`, `urutkanBuku`, `tampilDaftar`, `pinjamBuku`, `tampilPinjaman`, `kembalikanBuku`, dan `main`.
+Data disimpan dalam array paralel (`judul`, `stok`) dan array peminjaman (`pinjamIndeks`, `pinjamHari`). Buku diurutkan dengan bubble sort , lalu judul. Yang diurutkan adalah array `urutan[]` sehingga cukup menukar angka. Program dibagi ke dalam fungsi: `bacaAngka`, `bandingTeks`, `urutkanBuku`, `tampilDaftar`, `pinjamBuku`, `tampilPinjaman`, `kembalikanBuku`, dan `main`.
 
 Rancangan lengkap beserta alur program ada di `rancangan.md`.
 
@@ -49,7 +49,7 @@ gcc Library_digital.c -o Library_digital
 Contoh tampilan:
 
 ```
-Kategori Ilmiah :
+Daftar Buku:
    1) Biologi Dasar             (stok: 2)
    2) Book of Physics           (stok: 2)
    3) Science                   (stok: 3)
